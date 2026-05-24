@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+conda-env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project - data (large, can be re-downloaded)
+data/grid/
+data/raw/sample/
+
+# Project - checkpoints (can be re-generated)
+checkpoints/
+!checkpoints/.gitkeep
+
+# Project - ffmpeg binary (large)
+ffmpeg_bin/
+
+# Logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude / DeepSeek config
+.claude/
+.deepseek/
